@@ -1,0 +1,19 @@
+# FreeRADIUS Client Configuration Example
+# Copy this file to /etc/freeradius/3.0/clients.conf on your RADIUS server
+
+client fortigate {
+    # Replace with your FortiGate IP address
+    ipaddr = 192.168.1.10
+    
+    # Replace with a strong shared secret (same on FortiGate)
+    secret = YourStrongRADIUSSecret123!
+    
+    require_message_authenticator = yes
+}
+
+# Add additional clients as needed
+# client another_device {
+#     ipaddr = 192.168.1.20
+#     secret = AnotherStrongSecret456!
+#     require_message_authenticator = yes
+# }

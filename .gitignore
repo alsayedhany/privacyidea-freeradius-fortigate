@@ -1,0 +1,30 @@
+# Sensitive files
+*.conf
+*.ini
+!*.example
+*.key
+*.pem
+*.crt
+*.cfg
+*.log
+
+# Database backups
+*.sql
+*.db
+
+# Passwords and secrets
+secrets/
+passwords.txt
+*.secret
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE files
+.vscode/
+.idea/
+*.sublime-*

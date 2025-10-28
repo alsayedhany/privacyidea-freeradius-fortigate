@@ -1,0 +1,21 @@
+# PrivacyIDEA RADIUS Plugin Configuration
+# Copy this file to /etc/privacyidea/rlm_perl.ini on your RADIUS server
+
+[Default]
+URL = https://localhost/validate/check
+SSL_CHECK = false
+
+[Mapping user]
+
+[Attribute Fortinet-Group-Name]
+dir = user
+userAttribute = groups
+# Replace DC=example,DC=com with your domain
+regex = CN=([A-Za-z0-9 _\.-]+),.*DC=example,DC=com
+radiusAttribute = Fortinet-Group-Name
+
+[Attribute Class]
+
+[Attribute Filter-Id]
+
+[AttributeMapping]
